@@ -8,9 +8,9 @@ The framework is designed to provide a structured, AI-enhanced system that ensur
 
 The repository currently contains two core documents detailing the framework:
 
-1. **`Example-Portfolio-Management-Framework-Industry-Verticals.pdf`**An overview of the PMF operating model, including the four pillars of portfolio management, expected deliverables, and how AI can automate routine project management tasks.
+1. **`Example-Portfolio-Management-Framework-Industry-Verticals.pdf`**[https://github.com/st-mn/pmf/blob/main/Example-Portfolio-Management-Framework-Industry-Verticals.pdf] An overview of the PMF operating model, including the four pillars of portfolio management, expected deliverables, and how AI can automate routine project management tasks.
 
-1. **`SystemDesign_Industry_Verticals_PMF.pdf`**A detailed system design proposal outlining the architecture, integration maps, operational cadences, and phased implementation roadmap for deploying the PMF.
+1. **`SystemDesign_Industry_Verticals_PMF.pdf`**[https://github.com/st-mn/pmf/blob/main/SystemDesign_Industry_Verticals_PMF.pdf] A detailed system design proposal outlining the architecture, integration maps, operational cadences, and phased implementation roadmap for deploying the PMF.
 
 ## The Four Pillars of Portfolio Management
 
