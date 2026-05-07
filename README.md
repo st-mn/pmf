@@ -8,9 +8,9 @@ The framework is designed to provide a structured, AI-enhanced system that ensur
 
 The repository currently contains two core documents detailing the framework:
 
-1. **`Example-Portfolio-Management-Framework-Industry-Verticals.pdf`**[https://github.com/st-mn/pmf/blob/main/Example-Portfolio-Management-Framework-Industry-Verticals.pdf] An overview of the PMF operating model, including the four pillars of portfolio management, expected deliverables, and how AI can automate routine project management tasks.
+1. [https://github.com/st-mn/pmf/blob/main/Example-Portfolio-Management-Framework-Industry-Verticals.pdf] An overview of the PMF operating model, including the four pillars of portfolio management, expected deliverables, and how AI can automate routine project management tasks.
 
-1. **`SystemDesign_Industry_Verticals_PMF.pdf`**[https://github.com/st-mn/pmf/blob/main/SystemDesign_Industry_Verticals_PMF.pdf] A detailed system design proposal outlining the architecture, integration maps, operational cadences, and phased implementation roadmap for deploying the PMF.
+1. [https://github.com/st-mn/pmf/blob/main/SystemDesign_Industry_Verticals_PMF.pdf] A detailed system design proposal outlining the architecture, integration maps, operational cadences, and phased implementation roadmap for deploying the PMF.
 
 ## The Four Pillars of Portfolio Management
 
@@ -73,6 +73,8 @@ The deployment of the PMF is structured in a phased rollout to ensure foundation
 - **Phase 2: AI Integration & Automation:** Deploying meeting assistants, Slack automation, and AI-generated reporting.
 
 - **Phase 3: Advanced Analytics & Scale:** Implementing predictive risk models, automated capacity planning, and scaling across all verticals.
+
+Integration stubs are in separate repository: [https://github.com/st-mn/pmf-integrations/]
 
 ## Usage
 
